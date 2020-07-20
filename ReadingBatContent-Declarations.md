@@ -7,8 +7,6 @@ The `ReadingBatContent` value is created with a `readingBatContent {}` call.
 
 A `ReadingBatContent` value can have 3 `LanguageGroup` declarations: python, java, and kotlin.
 
-`LanguageGroup` values are created with: `python {}`, `java {}`, and `kotlin {}` calls.
-
 ## ReadingBatContent Properties:
 | Name            | Default                  | Description                                                |
 |-----------------|--------------------------|------------------------------------------------------------|
