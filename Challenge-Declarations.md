@@ -15,7 +15,7 @@ Additional notes:
 1) Python and Kotlin challenges require a `returnType` value. 
 The `returnType` value is inferred at runtime for Java challenges.
 
-2) Valid types for `returnType` include:
+2) Valid types for `returnType` are:
 *BooleanType*, *IntType*, *StringType*, *BooleanArrayType*, 
 *IntArrayType*, *StringArrayType*, *BooleanListType*,
 *IntListType*, *StringListType*.
