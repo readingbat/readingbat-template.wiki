@@ -3,7 +3,10 @@
 A `Challenge` object is named and created with a `challenge(name) {}` call in a 
 [ChallengeGroup](https://github.com/readingbat/readingbat-template/wiki/ChallengeGroup-Objects) object. 
 
-The *name* value is displayed as an element in the group of challenges. It serves as the default value for the filename as well.
+The *name* value is displayed as an element in the group of challenges.
+
+A `Challenge` object maps to a program in the filesystem or in a git repo.  The name of the `Challenge` object
+is the default value for the program filename.
 
 | Name           | Default                          | Description                                                |
 |----------------|----------------------------------|------------------------------------------------------------|
