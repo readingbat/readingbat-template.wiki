@@ -2,7 +2,7 @@
 
 A `LanguageGroup`object is created with: `python {}`, `java {}`, or `kotlin {}` calls.
 
-A `LanguageGroup` contains [ChallengeGroup](https://github.com/readingbat/readingbat-template/wiki/ChallengeGroup-Objects) objects. 
+A `LanguageGroup` object contains [ChallengeGroup](https://github.com/readingbat/readingbat-template/wiki/ChallengeGroup-Objects) objects. 
 
 ## LanguageGroup Properties
 | Name            | Default                       | Description                                                |
