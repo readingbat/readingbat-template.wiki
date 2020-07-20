@@ -1,7 +1,6 @@
 # LanguageGroup Declarations
 
 A `LanguageGroup` has `ChallengeGroup` declarations. 
-Each `ChallengeGroup` is named and created with a `group(name) {}` call. 
 
 ## LanguageGroup Properties
 | Name            | Default                       | Description                                                |
