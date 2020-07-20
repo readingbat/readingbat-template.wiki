@@ -5,7 +5,9 @@ which is of type `ReadingBatContent`.
 
 The `ReadingBatContent` value is created with a `readingBatContent {}` call.
 
-A `ReadingBatContent` value can have 3 `LanguageGroup` declarations: python, java, and kotlin.
+A `ReadingBatContent` value can have 3 types of 
+[LanguageGroup](https://github.com/readingbat/readingbat-template/wiki/LanguageGroup-Declarations) 
+declarations: python, java, and kotlin.
 
 ## ReadingBatContent Properties:
 | Name            | Default                  | Description                                                |
