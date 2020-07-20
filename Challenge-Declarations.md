@@ -1,6 +1,7 @@
 # Challenge Objects
 
-A `Challenge` object is named and created with a `challenge(name) {}` call. 
+A `Challenge` object is named and created with a `challenge(name) {}` call in a 
+[ChallengeGroup](https://github.com/readingbat/readingbat-template/wiki/ChallengeGroup-Objects) object. 
 
 The *name* value is displayed as an element in the group of challenges. It serves as the default value for the filename as well.
 
