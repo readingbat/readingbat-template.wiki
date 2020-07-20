@@ -14,7 +14,7 @@ The server can be run in two modes: development and production.
 Development mode allows you to edit content and see the updates in the browser without
 restarting the server.
 
-Enable development mode by uncommenting the `ktor.deployment.watch` variable in [application.conf](../blob/master/src/main/resources/application.conf#L31).
+Enable development mode by uncommenting the **ktor.deployment.watch** variable in [application.conf](../blob/master/src/main/resources/application.conf#L31).
 
 Run the server in development mode with:
 
@@ -30,7 +30,7 @@ Without it, you will have to restart the server after changes to the content des
 
 Production mode will cache challenges and parse them only once. 
 
-Enable production mode by commenting out the `ktor.deployment.watch` variable in [application.conf](../blob/master/src/main/resources/application.conf#L31).
+Enable production mode by commenting out the **ktor.deployment.watch** variable in [application.conf](../blob/master/src/main/resources/application.conf#L31).
 
 Run the server in with: `make uber`
 
