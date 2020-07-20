@@ -12,7 +12,7 @@ restarting the server.
 
 Enable development mode with:
 
-1) Uncomment the `ktor.deployment.watch` variable in [application.conf](./blob/master/src/main/resources/application.conf#L31).
+1) Uncomment the `ktor.deployment.watch` variable in [application.conf](../blob/master/src/main/resources/application.conf#L31).
 
 2) Run the server with: `make run` in a terminal window.
 
