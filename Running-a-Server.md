@@ -32,6 +32,8 @@ Production mode will cache challenges and parse them only once.
 
 Enable production mode by commenting out the **ktor.deployment.watch** variable in [application.conf](../blob/master/src/main/resources/application.conf#L31).
 
+Create an uberjar with: `make uberjar`
+
 Run the server in production with: `java -jar build/libs/server.jar`
 
 There are numerous deployment hosting options including: docker, Heroku, repl.it, gitpod.io
