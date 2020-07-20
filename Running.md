@@ -1,5 +1,9 @@
 # Running
 
+Make your ReadingBat content available by running the main() in 
+[src/main/kotlin/ContentServer.kt](../blob/master/src/main/kotlin/ContentServer.kt#L5).
+
+
 Running with redis enabled is optional. It is unnecessary for creating content, but 
 highly advisable in production. 
 
