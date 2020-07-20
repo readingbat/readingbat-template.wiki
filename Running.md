@@ -1,9 +1,9 @@
 # Running
 
-The server can be run in two modes: development and production.
-
 Running with redis enabled is optional. It is unnecessary for creating content, but 
 highly advisable in production. 
+
+The server can be run in two modes: development and production.
 
 ## Development Mode
 
