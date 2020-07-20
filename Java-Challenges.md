@@ -19,9 +19,9 @@ public class ClassName {
 }
 ```
 
-* * packageName* can be any valid Java package name.
-* * ClassName* can be any valid Java class name.
-* * methodName* can be any valid Java method name.
+* *packageName* can be any valid Java package name.
+* *ClassName* can be any valid Java class name.
+* *methodName* can be any valid Java method name.
 * You can have as many `System.out.println` statements as you want. Each `System.out.println` will act as a separate input for the user.
 * Please adhere to the same order of declarations as described here.
 
