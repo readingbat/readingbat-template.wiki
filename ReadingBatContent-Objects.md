@@ -1,12 +1,12 @@
 # ReadingBatContent Objects
 
-A [src/main/kotlin/Content.kt](../blob/master/src/main/kotlin/Content.kt) DSL description defines a variable named **content**, 
-which is of type `ReadingBatContent`.
+A [src/main/kotlin/Content.kt](../blob/master/src/main/kotlin/Content.kt) DSL description declares a variable named **content**, 
+which is assigned a `ReadingBatContent` object.
 
-The `ReadingBatContent` object is created with a `readingBatContent {}` call.
+A `ReadingBatContent` object is created with a `readingBatContent {}` call.
 
-A `ReadingBatContent` value can contain 3 types of 
-[LanguageGroup](https://github.com/readingbat/readingbat-template/wiki/LanguageGroup-Declarations) 
+A `ReadingBatContent` value can declare 3 types of 
+[LanguageGroup](https://github.com/readingbat/readingbat-template/wiki/LanguageGroup-Objects) 
 objects: python, java, and kotlin.
 
 ## ReadingBatContent Properties:
