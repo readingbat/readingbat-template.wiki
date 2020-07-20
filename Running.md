@@ -18,7 +18,8 @@ Enable development mode by uncommenting the `ktor.deployment.watch` variable in 
 
 Run the server in development mode with:
 
-1) Run the server with: `make run` in a terminal window or run the *main()* in [src/main/kotlin/ContentServer.kt](../blob/master/src/main/kotlin/ContentServer.kt#L5) from your IDE.
+1) Run the server with: `make run` in a terminal window. Alternatively, you can run the *main()* in 
+[ContentServer.kt](../blob/master/src/main/kotlin/ContentServer.kt#L5) from your IDE.
 
 2) Compile the code continuously with: `make cc` in a different terminal window. This step is optional.
 Without it, you will have to restart the server after changes to the content description file. 
