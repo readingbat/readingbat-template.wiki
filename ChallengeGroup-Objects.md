@@ -1,8 +1,8 @@
-# ChallengeGroup Declarations
+# ChallengeGroup Objects
 
-A `ChallengeGroup` is named and created with a `group(name) {}` call. 
+A `ChallengeGroup` object is named and created with a `group(name) {}` call. 
 
-A 'ChallengeGroup' has [Challenge](https://github.com/readingbat/readingbat-template/wiki/Challenge-Declarations) declarations. 
+A 'ChallengeGroup' object contains [Challenge](https://github.com/readingbat/readingbat-template/wiki/Challenge-Declarations) objects. 
 
 ## ChallengeGroups Properties:
 
