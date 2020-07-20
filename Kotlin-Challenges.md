@@ -10,7 +10,8 @@ fun List<String>.methodName(): String = mapIndexed { i, s -> i.toString() + s }.
 fun main() {
   println(listOf("a"). methodName())
   println(listOf("a", "b", "c", "d"). methodName())
-}```
+}
+```
 
 * *packageName* can be any valid Kotlin package name.
 * *methodName* can be any valid Kotlin method name.
