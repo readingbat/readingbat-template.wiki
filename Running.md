@@ -1,11 +1,11 @@
-## Running
+# Running
 
 The server can be run in two modes: development and production.
 
 Running with redis enabled is optional. It is unnecessary for creating content, but 
 highly advisable in production. 
 
-### Development Mode
+## Development Mode
 
 Development mode allows you to edit content and see the updates in the browser without
 restarting the server.
@@ -21,7 +21,7 @@ Without it, you will have to restart the server after changes to the content des
 
 4) View your content at http://0.0.0.0:8080
 
-### Production Mode
+## Production Mode
 
 Production mode will cache challenges and parse them only once. 
 
