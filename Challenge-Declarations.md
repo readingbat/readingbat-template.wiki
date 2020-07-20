@@ -2,9 +2,11 @@
 
 A `Challenge` object is named and created with a `challenge(name) {}` call. 
 
+The *name* value is displayed as an element in the group of challenges. It serves as the default value for the filename as well.
+
 | Name           | Default                          | Description                                                |
 |----------------|----------------------------------|------------------------------------------------------------|
-| fileName       | *Required*                       | Languages-specific source for the challenges               |
+| fileName       | name in `challenge(name) {}`     | Languages-specific source for the challenges               |
 | description    | `""`                             | Challenge description (supports markdown)                  |
 | returnType     | *Required* for python and kotlin | Challenge return type                                      |
 | codingBatEquiv | `""`                             | ID of a CodingBat equivalent                               |
