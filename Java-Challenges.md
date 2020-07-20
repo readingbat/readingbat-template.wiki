@@ -22,7 +22,7 @@ public class ClassName {
 * *packageName* can be any valid Java package name.
 * *ClassName* can be any valid Java class name.
 * *methodName* can be any valid Java method name.
-* Each `System.out.println` will act as a separate input for the user. You can have as many as you want. 
+* Each `System.out.println()` will act as a separate input for the user. You can have as many as you want. 
 * Please adhere to the same order of declarations as described here.
 
 
