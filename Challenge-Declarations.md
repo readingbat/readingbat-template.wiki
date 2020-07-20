@@ -14,10 +14,12 @@ The *name* value is displayed as an element in the group of challenges. It serve
 
 Additional notes:
 
-1) Python and Kotlin challenges require a `returnType` value. 
+* A complete challenge filename is `packageName`/`fileName` 
+
+* Python and Kotlin challenges require a `returnType` value. 
 The `returnType` value is inferred at runtime for Java challenges.
 
-2) Valid types for `returnType` are:
+* Valid types for `returnType` are:
 *BooleanType*, *IntType*, *StringType*, *BooleanArrayType*, 
 *IntArrayType*, *StringArrayType*, *BooleanListType*,
 *IntListType*, *StringListType*.
