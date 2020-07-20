@@ -5,7 +5,7 @@ A `ChallengeGroup` object is named and created with a `group(name) {}` call in a
 
 The name appears as title for a group of challenges for a particular language. 
 
-A 'ChallengeGroup' object contains [Challenge](https://github.com/readingbat/readingbat-template/wiki/Challenge-Declarations) objects. 
+A `ChallengeGroup` object contains [Challenge](https://github.com/readingbat/readingbat-template/wiki/Challenge-Declarations) objects. 
 
 ## ChallengeGroups Properties:
 
