@@ -2,7 +2,7 @@
 
 A `ChallengeGroup` is named and created with a `group(name) {}` call. 
 
-A 'ChallengeGroup' has 'Challenge' declarations. 
+A 'ChallengeGroup' has [Challenge](https://github.com/readingbat/readingbat-template/wiki/Challenge-Declarations) declarations. 
 
 ## ChallengeGroups Properties:
 
