@@ -1,6 +1,6 @@
-# Challenge Declarations
+# Challenge Objects
 
-A `Challenge` is named and created with a `challenge(name) {}` call. 
+A `Challenge` object is named and created with a `challenge(name) {}` call. 
 
 | Name           | Default                          | Description                                                |
 |----------------|----------------------------------|------------------------------------------------------------|
