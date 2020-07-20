@@ -1,4 +1,4 @@
-[Running](https://github.com/readingbat/readingbat-template/wiki/Running)
+[Running a ReadingBat Server](https://github.com/readingbat/readingbat-template/wiki/Running-a-ReadingBat-Server)
 
 [Server Configuration](https://github.com/readingbat/readingbat-template/wiki/Server-Configuration)
 
