@@ -2,7 +2,7 @@
 
 A `LanguageGroup` is created with: `python {}`, `java {}`, or `kotlin {}` calls.
 
-A `LanguageGroup` has `ChallengeGroup` declarations. 
+A `LanguageGroup` has [ChallengeGroup](https://github.com/readingbat/readingbat-template/wiki/ChallengeGroup-Declarations) declarations. 
 
 ## LanguageGroup Properties
 | Name            | Default                       | Description                                                |
