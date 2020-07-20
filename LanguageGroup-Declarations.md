@@ -1,5 +1,7 @@
 # LanguageGroup Declarations
 
+A `LanguageGroup` is created with: `python {}`, `java {}`, or `kotlin {}` calls.
+
 A `LanguageGroup` has `ChallengeGroup` declarations. 
 
 ## LanguageGroup Properties
