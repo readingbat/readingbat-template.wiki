@@ -14,7 +14,7 @@ The *name* value is displayed as an element in the group of challenges. It serve
 
 Additional notes:
 
-* A complete challenge filename is `packageName`/`fileName` 
+* A complete challenge filename is `ChallengeGroup.packageName`/`Challenge.fileName` 
 
 * Python and Kotlin challenges require a `returnType` value. 
 The `returnType` value is inferred at runtime for Java challenges.
