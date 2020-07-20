@@ -1,4 +1,4 @@
-# Running
+# Running a ReadingBat Server
 
 Run the main() in 
 [src/main/kotlin/ContentServer.kt](../blob/master/src/main/kotlin/ContentServer.kt#L5) 
