@@ -36,4 +36,6 @@ Create an uberjar with: `make uberjar`
 
 Run the server in production with: `java -jar build/libs/server.jar`
 
-There are numerous deployment hosting options including: docker, Heroku, repl.it, gitpod.io
+## Deployment Options
+
+There are numerous deployment hosting options including: docker, Heroku, gitpod.io
