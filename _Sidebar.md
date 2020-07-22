@@ -14,3 +14,5 @@ Challenge Code
 * [Kotlin Code](https://github.com/readingbat/readingbat-template/wiki/Kotlin-Challenges)
 
 [Kotlin Tips](https://github.com/readingbat/readingbat-template/wiki/Kotlin-Tips)
+
+[GitHub Tips](https://github.com/readingbat/readingbat-template/wiki/GitHub-Tips)
