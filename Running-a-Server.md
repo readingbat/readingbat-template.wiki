@@ -10,8 +10,9 @@ The server can be run in two modes: development and production.
 
 ## Development Mode
 
-Development mode allows you to edit [Content.kt](../blob/master/src/main/kotlin/Content.kt) 
-and see the updates in the browser without restarting the server.
+Development mode allows you to edit the [Content.kt](../blob/master/src/main/kotlin/Content.kt) 
+description file and see the updates in the browser without restarting the server. It also allows 
+you to edit challenge code without restarting the server. 
 
 Enable development mode with:
 
@@ -29,11 +30,10 @@ Run the server in development mode with:
 from your IDE.
 
 2) Compile the code continuously with: `make cc` in a different terminal window. This step is optional.
-Without it, you will have to restart the server after changes to the content description file. 
+Without it, you will have to restart the server after changes to the [Content.kt](../blob/master/src/main/kotlin/Content.kt) 
+description file. 
 
 3) View your content at http://0.0.0.0:8080
-
-Challenge code can be updated without restarting the server in 
 
 ## Production Mode
 
