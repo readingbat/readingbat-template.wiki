@@ -16,16 +16,16 @@ and see the updates in the browser without restarting the server.
 Enable development mode with:
 
 1) Assign **readingbat.site.production** in 
-[application.conf](../src/main/resources/application.conf#L9) 
+[application.conf](../blob/master/src/main/resources/application.conf#L9) 
 to **false**.
 
 2) Uncomment **ktor.deployment.watch** in 
-[application.conf](../src/main/resources/application.conf#L31).
+[application.conf](../blob/master/src/main/resources/application.conf#L31).
 
 Run the server in development mode with:
 
 1) Run the server with: `make run` in a terminal window. Alternatively, you can run the *main()* in 
-[ContentServer.kt](../src/main/kotlin/ContentServer.kt#L5) 
+[ContentServer.kt](../blob/master/src/main/kotlin/ContentServer.kt#L5) 
 from your IDE.
 
 2) Compile the code continuously with: `make cc` in a different terminal window. This step is optional.
@@ -42,11 +42,11 @@ Production mode will cache challenges and parse them only once.
 Enable production mode with:
 
 1) Assign **readingbat.site.production** in 
-[application.conf](../src/main/resources/application.conf#L9) 
+[application.conf](../blob/master/src/main/resources/application.conf#L9) 
 to **true**.
 
 2) Comment out **ktor.deployment.watch** in 
-[application.conf](../src/main/resources/application.conf#L31).
+[application.conf](../blob/master/src/main/resources/application.conf#L31).
 
 Create an uberjar with: `make uberjar`
 
