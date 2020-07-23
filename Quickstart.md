@@ -6,7 +6,7 @@
 and click on the 
 [![](https://github.com/readingbat/readingbat-template/blob/master/docs/template_button.png) button](https://github.com/readingbat/readingbat-template/generate) to clone the repo and create your own ReadingBat content.
 
-* Go to the newly created repo on GitHub.com with your browser. 
+* Open your browser to the newly created repo. 
 
 * Create a Gitpod.io workspace by prefixing the GitHub URL with `gitpod.io/#` and hitting return. 
 (Gitpod provides a [browser extension](https://www.gitpod.io/docs/browser-extension/) for Chrome that makes this step even easier.
