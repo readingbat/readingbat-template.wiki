@@ -2,7 +2,9 @@
 
 * Create an account on [Gitpod.io](https://gitpod.io)
 
-* Click on the [![](https://github.com/readingbat/readingbat-template/blob/master/docs/template_button.png) button](https://github.com/readingbat/readingbat-template/generate) to clone the template repo and create your own ReadingBat content.
+* Go to the [ReadingBat Template](https://github.com/readingbat/readingbat-template) 
+and click on the 
+[![](https://github.com/readingbat/readingbat-template/blob/master/docs/template_button.png) button](https://github.com/readingbat/readingbat-template/generate) to clone the template repo and create your own ReadingBat content.
 
 * Go to the newly created repo on GitHub.com with your browser. 
 
