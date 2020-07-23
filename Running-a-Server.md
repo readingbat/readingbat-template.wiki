@@ -1,7 +1,7 @@
 # Running a Server
 
 Run the main() in 
-[src/main/kotlin/ContentServer.kt](https://github.com/readingbat/readingbat-template/blob/master/src/main/kotlin/ContentServer.kt#L5) 
+[src/main/kotlin/ContentServer.kt](../blob/master/src/main/kotlin/ContentServer.kt#L5) 
 to view your ReadingBat content.
 
 Running with redis enabled is optional. It is unnecessary for creating content, but highly advisable in production. 
