@@ -16,6 +16,8 @@ and click on the
 * Once the server is running, you will see a window notifying you that "A service is available on port 8080." Click 
 on the `Open Browser` button.
 
+* You can now edit the content as you wish and push it to GitHub.
+
 * See [Running a Server](https://github.com/readingbat/readingbat-template/wiki/Running-a-Server) for development mode options. 
 
 
