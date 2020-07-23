@@ -1,4 +1,4 @@
-[ReadingBat Quickstart](https://github.com/readingbat/readingbat-template/wiki/Quickstart)
+[Quickstart](https://github.com/readingbat/readingbat-template/wiki/Quickstart)
 
 [Running a Server](https://github.com/readingbat/readingbat-template/wiki/Running-a-Server)
 
