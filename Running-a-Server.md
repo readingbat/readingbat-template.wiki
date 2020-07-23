@@ -10,22 +10,22 @@ The server can be run in two modes: development and production.
 
 ## Development Mode
 
-Development mode allows you to edit [Content.kt](https://github.com/readingbat/readingbat-template/blob/master/src/main/kotlin/Content.kt) 
+Development mode allows you to edit [Content.kt](../blob/master/src/main/kotlin/Content.kt) 
 and see the updates in the browser without restarting the server.
 
 Enable development mode with:
 
 1) Assign **readingbat.site.production** in 
-[application.conf](https://github.com/readingbat/readingbat-template/blob/master/src/main/resources/application.conf#L9) 
+[application.conf](../src/main/resources/application.conf#L9) 
 to **false**.
 
 2) Uncomment **ktor.deployment.watch** in 
-[application.conf](https://github.com/readingbat/readingbat-template/blob/master/src/main/resources/application.conf#L31).
+[application.conf](../src/main/resources/application.conf#L31).
 
 Run the server in development mode with:
 
 1) Run the server with: `make run` in a terminal window. Alternatively, you can run the *main()* in 
-[ContentServer.kt](https://github.com/readingbat/readingbat-template/blob/master/src/main/kotlin/ContentServer.kt#L5) 
+[ContentServer.kt](../src/main/kotlin/ContentServer.kt#L5) 
 from your IDE.
 
 2) Compile the code continuously with: `make cc` in a different terminal window. This step is optional.
@@ -42,11 +42,11 @@ Production mode will cache challenges and parse them only once.
 Enable production mode with:
 
 1) Assign **readingbat.site.production** in 
-[application.conf](https://github.com/readingbat/readingbat-template/blob/master/src/main/resources/application.conf#L9) 
+[application.conf](../src/main/resources/application.conf#L9) 
 to **true**.
 
 2) Comment out **ktor.deployment.watch** in 
-[application.conf](https://github.com/readingbat/readingbat-template/blob/master/src/main/resources/application.conf#L31).
+[application.conf](../src/main/resources/application.conf#L31).
 
 Create an uberjar with: `make uberjar`
 
