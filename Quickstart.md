@@ -15,7 +15,7 @@ button to clone the template repo and create your own ReadingBat content.
 * Once the server is running, you will see a window notifying you that "A service is available on port 8080." Click 
 on the `Open Browser` button.
 
-* See [] for development mode options. 
+* See [Running a Server](https://github.com/readingbat/readingbat-template/wiki/Running-a-Server) for development mode options. 
 
 
 
