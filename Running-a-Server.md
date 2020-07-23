@@ -10,9 +10,8 @@ The server can be run in two modes: development and production.
 
 ## Development Mode
 
-Development mode allows you to edit the [Content.kt](../blob/master/src/main/kotlin/Content.kt) 
-description file and see the updates in the browser without restarting the server. It also allows 
-you to edit challenge code without restarting the server. 
+Development mode allows you to see updates to the [Content.kt](../blob/master/src/main/kotlin/Content.kt) 
+description file and challenge code without restarting the server.
 
 Enable development mode with:
 
