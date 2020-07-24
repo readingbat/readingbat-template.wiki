@@ -27,7 +27,7 @@ The `returnType` value is inferred at runtime for Java challenges.
 *IntListType*, *StringListType*.
 
 
-Additional notes:
+## Additional Notes
 
 * A complete challenge filename is `ChallengeGroup.packageName`/`Challenge.fileName` 
 
