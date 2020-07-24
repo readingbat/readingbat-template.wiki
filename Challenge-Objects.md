@@ -16,9 +16,7 @@ is the default value for the program filename.
 | codingBatEquiv | `""`                             | ID of a CodingBat equivalent                               |
 
 
-Additional notes:
-
-* A complete challenge filename is `ChallengeGroup.packageName`/`Challenge.fileName` 
+## Return Types
 
 * Python and Kotlin challenges require a `returnType` value. 
 The `returnType` value is inferred at runtime for Java challenges.
@@ -27,3 +25,13 @@ The `returnType` value is inferred at runtime for Java challenges.
 *BooleanType*, *IntType*, *StringType*, *BooleanArrayType*, 
 *IntArrayType*, *StringArrayType*, *BooleanListType*,
 *IntListType*, *StringListType*.
+
+
+Additional notes:
+
+* A complete challenge filename is `ChallengeGroup.packageName`/`Challenge.fileName` 
+
+* Challenge descriptions can be embedded in the code with comments or specified in the Content.kt file.
+
+
+
