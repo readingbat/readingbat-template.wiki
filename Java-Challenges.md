@@ -5,6 +5,8 @@ Java challenges must adhere to this general format:
 ```java
 package packageName;
 
+// @desc This is a description of **methodName**
+
 public class ClassName {
 
   public static String methodName(String str) {
