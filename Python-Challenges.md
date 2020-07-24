@@ -3,6 +3,8 @@
 Python challenges must adhere to this general format:
 
 ```python
+# @desc This is a description of **func_name**
+
 def func_name(s):              
     c = 2 * s
     return c
