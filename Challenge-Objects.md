@@ -31,7 +31,9 @@ Additional notes:
 
 * A complete challenge filename is `ChallengeGroup.packageName`/`Challenge.fileName` 
 
-* Challenge descriptions can be embedded in the code with comments or specified in the Content.kt file.
+* Challenge descriptions can be embedded in the code with comments or specified in the 
+[Content.kt]((../blob/master/src/main/kotlin/ContentServer.kt) 
+file.
 
 
 
