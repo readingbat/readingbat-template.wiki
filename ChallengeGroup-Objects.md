@@ -20,8 +20,21 @@ The `includeFiles` and `includeFilesWithType` properties make it easy to include
 with a filename patern. Use `includeFiles` with Java challenges and `includeFilesWithType`
 with Python and Kotlin challenges.
 
-Use `includeFilesWithType = "slice*.py" returns StringType` to include all python challenges in
-a package that start with *slice\*.
+Use:
+```
+group("Group 1") {
+  packageName = "group1"
+  includeFilesWithType = "slice*.py" returns StringType
+}
+```
+to include all python challenges in a package that start with *slice\*. They must all return the same type, which
+in this case is *StringType*.
 
-Use `includeFiles = "array*.java" returns StringType` to include all java challenges in
-a package that start with *array\*.
+Use:
+```
+group("Group 1") {
+  packageName = "group1"
+  includeFiles = "array*.java"
+}
+```
+to include all java challenges in a package that start with *array\*.
