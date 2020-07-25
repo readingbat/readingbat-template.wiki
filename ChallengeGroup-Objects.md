@@ -7,7 +7,7 @@ The name appears as title for a group of challenges for a particular language.
 
 A `ChallengeGroup` object declares [Challenge](https://github.com/readingbat/readingbat-template/wiki/Challenge-Declarations) objects. 
 
-## ChallengeGroups Properties:
+## ChallengeGroups Properties
 
 | Name                 | Default                       | Description                               |
 |----------------------|--------------|------------------------------------------------------------|
@@ -16,4 +16,10 @@ A `ChallengeGroup` object declares [Challenge](https://github.com/readingbat/rea
 | includeFiles         |              |                                                            |
 | includeFilesWithType |              |                                                            |
 
+The `includeFiles` and `includeFilesWithType` properties make it easy to include multiple challenges
+with a filename regular expression. Use `includeFiles` with Java challenges and `includeFilesWithType`
+with Python and Kotlin challenges.
+
+Use `includeFilesWithType = "slice*.py" returns StringType` to include all python challenges in
+a package that start with *slice\**
 
