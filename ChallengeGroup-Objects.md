@@ -13,11 +13,11 @@ A `ChallengeGroup` object declares [Challenge](https://github.com/readingbat/rea
 |----------------------|--------------|------------------------------------------------------------|
 | packageName          | `""`         | Languages-specific source for the challenges               |
 | description          | `""`         | Group description (supports markdown)                      |
-| includeFiles         |              |                                                            |
-| includeFilesWithType |              |                                                            |
+| includeFiles         |              | Include multiple java challenges, that match a filename pattern |
+| includeFilesWithType |              | Include multiple python or kotlin challenges, that match a filename pattern  |
 
 The `includeFiles` and `includeFilesWithType` properties make it easy to include multiple challenges
-with a filename regular expression. Use `includeFiles` with Java challenges and `includeFilesWithType`
+with a filename patern. Use `includeFiles` with Java challenges and `includeFilesWithType`
 with Python and Kotlin challenges.
 
 Use `includeFilesWithType = "slice*.py" returns StringType` to include all python challenges in
