@@ -21,5 +21,7 @@ with a filename regular expression. Use `includeFiles` with Java challenges and 
 with Python and Kotlin challenges.
 
 Use `includeFilesWithType = "slice*.py" returns StringType` to include all python challenges in
-a package that start with *slice\**
+a package that start with *slice\*.
 
+Use `includeFiles = "array*.java" returns StringType` to include all java challenges in
+a package that start with *array\*.
