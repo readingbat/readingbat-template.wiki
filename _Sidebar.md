@@ -1,5 +1,7 @@
 [Quickstart](https://github.com/readingbat/readingbat-template/wiki/Quickstart)
 
+[Setup](https://github.com/readingbat/readingbat-template/wiki/Setup)
+
 [Running a Server](https://github.com/readingbat/readingbat-template/wiki/Running-a-Server)
 
 [Server Configuration](https://github.com/readingbat/readingbat-template/wiki/Server-Configuration)
