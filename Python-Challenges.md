@@ -22,5 +22,6 @@ if __name__ == '__main__':
 
 * *func_name* can be any valid Python function name.
 * Challenge descriptions are embedded within Python comments (with **@desc** attribute).
+* Challenge descriptions support [markdown](https://www.markdownguide.org/cheat-sheet/).
 * Each `print()` will act as a separate input for the user. You can have as many as you want.
 * Please adhere to the same order of declarations as described here.
