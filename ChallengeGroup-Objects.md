@@ -22,7 +22,7 @@ Group `description` properties can include [markdown](https://www.markdownguide.
 
 ### includeFiles and includeFilesWithType
 
-The `includeFiles` and `includeFilesWithType` properties make it easy to include multiple challenges
+* The `includeFiles` and `includeFilesWithType` properties make it easy to include multiple challenges
 using a filename patern. Use `includeFiles` with Java challenges and `includeFilesWithType`
 with Python and Kotlin challenges.
 
