@@ -26,7 +26,8 @@ To include all python challenges in a package that start with **slice\***, use:
 ```kotlin
 group("Group 1") {
   packageName = "group1"
-  includeFilesWithType = "slice*.py" returns StringType   // They must all return the same type, which in this case is StringType
+  // All challenges must have the same return type, which in this case is StringType
+  includeFilesWithType = "slice*.py" returns StringType   
 }
 ```
 
