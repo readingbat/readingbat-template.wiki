@@ -5,7 +5,7 @@ which is assigned a `ReadingBatContent` object.
 
 A `ReadingBatContent` object is created with a `readingBatContent {}` call.
 
-A `ReadingBatContent` value can declare 3 types of 
+A `ReadingBatContent` value can define 3 types of 
 [LanguageGroup](https://github.com/readingbat/readingbat-template/wiki/LanguageGroup-Objects) 
 objects: python, java, and kotlin.
 
@@ -14,4 +14,4 @@ objects: python, java, and kotlin.
 |-----------------|--------------------------|------------------------------------------------------------|
 | repo            | `FileSystemSource("./")` | Default source for the challenges                          |
 | branchName      | `"master"`               | Default Github branch name for the sources                 |
-| cacheChallenges | `isProduction()`         | Determines if challenges are cached after being read.     | 
+| cacheChallenges | `isProduction()`         | Determines if challenges are cached after being read.      | 
