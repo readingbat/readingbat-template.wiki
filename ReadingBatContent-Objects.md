@@ -1,6 +1,6 @@
 # ReadingBatContent Objects
 
-A [src/main/kotlin/Content.kt](../blob/master/src/main/kotlin/Content.kt) DSL description declares a variable named **content**, 
+The [src/main/kotlin/Content.kt](../blob/master/src/main/kotlin/Content.kt) DSL description declares a variable named **content**, 
 which is assigned a `ReadingBatContent` object.
 
 A `ReadingBatContent` object is created with a `readingBatContent {}` call.
@@ -14,4 +14,4 @@ objects: python, java, and kotlin.
 |-----------------|--------------------------|------------------------------------------------------------|
 | repo            | `FileSystemSource("./")` | Default source for the challenges                          |
 | branchName      | `"master"`               | Default Github branch name for the sources                 |
-| cacheChallenges | `!isProduction()`        | Determines if challenges are chanced after being read.     | 
+| cacheChallenges | `isProduction()`         | Determines if challenges are cached after being read.     | 
