@@ -43,7 +43,7 @@ group("Group 1") {
 }
 ```
 
-* Valid types for `returns` values are:
+* Valid return type values are:
 *BooleanType*, *IntType*, *StringType*, *BooleanArrayType*, 
 *IntArrayType*, *StringArrayType*, *BooleanListType*,
 *IntListType*, *StringListType*.
