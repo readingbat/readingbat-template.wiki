@@ -9,28 +9,29 @@ A `ChallengeGroup` object declares [Challenge](https://github.com/readingbat/rea
 
 ## ChallengeGroups Properties
 
-| Name                 | Default                       | Description                               |
-|----------------------|--------------|------------------------------------------------------------|
-| packageName          | `""`         | Languages-specific source for the challenges               |
-| description          | `""`         | Group description (supports markdown)                      |
-| includeFiles         |              | Include multiple java challenges, that match a filename pattern |
+| Name                 | Default                       | Description                                                 |
+|----------------------|--------------|------------------------------------------------------------------------------|
+| packageName          | `""`         | Directory for the challenge sources                                          |
+| description          | `""`         | Group description (supports markdown)                                        |
+| includeFiles         |              | Include multiple java challenges, that match a filename pattern              |
 | includeFilesWithType |              | Include multiple python or kotlin challenges, that match a filename pattern  |
 
+Group `description` properties can include [markdown](https://www.markdownguide.org/cheat-sheet/).
+
 The `includeFiles` and `includeFilesWithType` properties make it easy to include multiple challenges
-with a filename patern. Use `includeFiles` with Java challenges and `includeFilesWithType`
+using a filename patern. Use `includeFiles` with Java challenges and `includeFilesWithType`
 with Python and Kotlin challenges.
 
-To include all python challenges in a package that start with *slice\*. They must all return the same type, which
-in this case is *StringType*, use:
+To include all python challenges in a package that start with **slice\***, use:
 ```kotlin
 group("Group 1") {
   packageName = "group1"
-  includeFilesWithType = "slice*.py" returns StringType
+  includeFilesWithType = "slice*.py" returns StringType   // They must all return the same type, which in this case is StringType
 }
 ```
 
 
-To include all java challenges in a package that start with *array\*, use:
+To include all java challenges in a package that start with **array\***, use:
 ```kotlin
 group("Group 1") {
   packageName = "group1"
