@@ -47,3 +47,7 @@ group("Group 1") {
 *BooleanType*, *IntType*, *StringType*, *BooleanArrayType*, 
 *IntArrayType*, *StringArrayType*, *BooleanListType*,
 *IntListType*, *StringListType*.
+
+* The `includeFiles` or `includeFilesWithType` properties require a 
+[Github personal access token](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line) 
+when used with a `GitHubRepo` object.
