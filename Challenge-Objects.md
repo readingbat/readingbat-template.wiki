@@ -18,10 +18,11 @@ is the default value for the program filename.
 
 ## Return Types
 
-* Python and Kotlin challenges require a `returnType` value. 
-The `returnType` value is inferred at runtime for Java challenges.
+* Java Challenges do not require a `returnType` property value because they are inferred at runtime.
 
-* Valid types for `returnType` are:
+* Python and Kotlin challenges require a `returnType` property value. 
+
+* Valid return type values are:
 *BooleanType*, *IntType*, *StringType*, *BooleanArrayType*, 
 *IntArrayType*, *StringArrayType*, *BooleanListType*,
 *IntListType*, *StringListType*.
