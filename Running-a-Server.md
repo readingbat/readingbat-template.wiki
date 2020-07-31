@@ -40,11 +40,14 @@ Production mode will cache challenges and parse them only once.
 
 Enable production mode with:
 
-1) Assign **readingbat.site.production** in 
+1) Adjust the `readingBatContent.repo` property in 
+[Content.kt](../blob/master/src/main/kotlin/Content.kt#L10) to reference the appropriate `GitHubRepo` value. 
+
+2) Assign **readingbat.site.production** in 
 [application.conf](../blob/master/src/main/resources/application.conf#L9) 
 to **true**.
 
-2) Comment out **ktor.deployment.watch** in 
+3) Comment out **ktor.deployment.watch** in 
 [application.conf](../blob/master/src/main/resources/application.conf#L31).
 
 Create an uberjar with: `make uberjar`
