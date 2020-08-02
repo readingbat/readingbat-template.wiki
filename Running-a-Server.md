@@ -32,7 +32,7 @@ from your IDE.
 Without it, you will have to restart the server after changes to the [Content.kt](../blob/master/src/main/kotlin/Content.kt) 
 description file. 
 
-3) View your content at http://0.0.0.0:8080
+3) View your content at http://0.0.0.0:8080 (or http://127.0.0.1:8080 if you are using Windows)
 
 ## Production Mode
 
